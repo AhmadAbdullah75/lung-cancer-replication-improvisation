@@ -14,7 +14,7 @@
 **Task 3:** Improvisation — Improve upon original methodology  
 
 ## Project Structure
-LUNGCANCER_REPLICATION_A/
+LUNGCANCER_REPLICATION_Assignment/
 ├── datasets/               Dataset 1 and Dataset 2 CSV files
 ├── task2_replication/      Original replication code and saved models
 │   └── results_replication/ Output plots and metrics from Task 2
