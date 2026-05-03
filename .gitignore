@@ -32,6 +32,5 @@ ENV/
 
 # Local data or large files (optional, but good to have)
 *.log
-*.csv
-# If datasets are too large, uncomment the next line
-# datasets/
+# *.csv        ← COMMENT THIS LINE OUT (or delete it)
+# datasets/    ← already commented, so datasets are included
