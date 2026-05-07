@@ -22,6 +22,12 @@ LUNGCANCER_REPLICATION_Assignment/
 │   └── results_improved/   Output plots and metrics from Task 3
 ├── paper/                  Original paper PDF
 └── README.md               This file
+└──Replication_Report.pdf
+└──Improvisation_Report.pdf
+
+## Reports
+- [Replication Report (PDF)](./Replication_Report.pdf)
+- [Improvisation Report (PDF)](./Improvisation_Report.pdf)
 
 ## Task 2 Results (Replication)
 | Dataset | Paper Reported | Replicated |
